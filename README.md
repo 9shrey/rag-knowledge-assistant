@@ -125,7 +125,7 @@ npm run dev
 
 | Variable | Default | Description |
 |----------|---------|-------------|
-| `DATABASE_URL` | `postgresql://raguser:ragpass@localhost:5432/ragdb` | PostgreSQL connection |
+| `DATABASE_URL` | `postgresql+psycopg2://raguser:ragpass@localhost:5432/ragdb` | PostgreSQL connection |
 | `OPENAI_API_KEY` | (required) | OpenAI API key |
 | `OPENAI_CHAT_MODEL` | `gpt-4o-mini` | Chat model for answers |
 | `OPENAI_EMBEDDING_MODEL` | `text-embedding-3-small` | Embedding model |
