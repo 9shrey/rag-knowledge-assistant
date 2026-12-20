@@ -1,7 +1,6 @@
 """Evaluation service for RAG pipeline metrics."""
 
 import time
-from typing import Optional
 from sqlalchemy.orm import Session
 from app.models.document import EvaluationRun, EvaluationExample
 from app.rag.answer_service import chat_query

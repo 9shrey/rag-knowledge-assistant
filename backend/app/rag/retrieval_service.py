@@ -2,7 +2,6 @@
 
 import math
 from typing import Optional
-from sqlalchemy import text
 from sqlalchemy.orm import Session
 from app.models.document import DocumentChunk, Document
 from app.core.config import settings

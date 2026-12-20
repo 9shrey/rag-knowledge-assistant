@@ -1,5 +1,4 @@
 import hashlib
-import os
 from pathlib import Path
 from typing import Optional
 
@@ -7,7 +6,6 @@ import pypdf
 from sqlalchemy.orm import Session
 
 from app.models.document import Document
-from app.core.config import settings
 
 UPLOAD_DIR = Path("uploads")
 UPLOAD_DIR.mkdir(exist_ok=True)

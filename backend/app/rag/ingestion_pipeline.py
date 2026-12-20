@@ -3,7 +3,6 @@
 from sqlalchemy.orm import Session
 
 from app.models.document import Document, DocumentChunk
-from app.core.config import settings
 from app.rag.embedding_service import get_embedding_provider
 
 

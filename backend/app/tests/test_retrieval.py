@@ -52,7 +52,6 @@ class TestVectorSearch:
         provider = MockEmbeddingProvider(dimension=1536)
 
         # Create chunks with embeddings
-        import asyncio
         chunk1_text = "The capital of France is Paris. It is known for the Eiffel Tower."
         chunk2_text = "Machine learning is a subset of artificial intelligence."
         chunk3_text = "France has a rich cultural history in art and cuisine."

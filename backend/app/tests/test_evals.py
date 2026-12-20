@@ -1,6 +1,5 @@
 """Tests for evaluation system."""
 
-import uuid
 import pytest
 from app.models.document import EvaluationExample
 
@@ -71,8 +70,6 @@ class TestEvaluationEndpoint:
 
     @pytest.mark.asyncio
     async def test_run_evals_with_examples(self, test_client, db_session):
-        from app.models.document import EvaluationExample
-
         examples = [
             EvaluationExample(
                 question="What is the capital of France?",

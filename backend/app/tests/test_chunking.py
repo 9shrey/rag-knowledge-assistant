@@ -1,6 +1,5 @@
 """Tests for document chunking pipeline."""
 
-import pytest
 
 
 class TestChunking:

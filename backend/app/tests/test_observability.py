@@ -1,6 +1,5 @@
 """Tests for observability and query logging."""
 
-import uuid
 import pytest
 from app.models.document import QueryLog
 

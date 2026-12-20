@@ -1,13 +1,11 @@
 import pytest
-from sqlalchemy import create_engine, event, Text, text
+from sqlalchemy import create_engine, Text
 from sqlalchemy.orm import sessionmaker
-from sqlalchemy import __version__ as sa_version
 
 # --- Deep monkey-patches for SQLite compatibility ---
 
 from pgvector.sqlalchemy import Vector as _Vector
 from sqlalchemy.dialects.postgresql import UUID as _PGSQL_UUID
-from sqlalchemy.sql.type_api import TypeEngine
 import uuid as _uuid
 
 # Store originals
